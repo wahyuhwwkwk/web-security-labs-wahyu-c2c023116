@@ -1,0 +1,1 @@
+Perbedaan Versi Rentan dan Aman adalah: adanya tambahan coding yang disertakan agar orang lain tidak bisa menaruh script yang diinginkannya
